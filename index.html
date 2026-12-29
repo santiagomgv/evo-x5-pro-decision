@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GMKtec EVO-X5 Pro — ¿Merece la pena para 4 amigos?</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --card: #181b22;
+    --card2: #1f232c;
+    --border: #2a2f3a;
+    --text: #e6e8ee;
+    --muted: #9aa3b2;
+    --accent: #4f8cff;
+    --accent2: #22c1a6;
+    --warn: #ffb454;
+    --bad: #ff6b6b;
+    --good: #3ddc97;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 32px 16px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header {
+    text-align: center;
+    padding: 32px 24px 28px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: linear-gradient(135deg, #1a2030, #141821);
+    margin-bottom: 24px;
+  }
+  header .tag {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    padding: 4px 14px;
+    margin-bottom: 14px;
+  }
+  header h1 {
+    font-size: 30px;
+    line-height: 1.25;
+    margin-bottom: 8px;
+    letter-spacing: -.01em;
+  }
+  header p.sub { color: var(--muted); font-size: 15px; }
+  .verdict {
+    border: 1px solid var(--accent);
+    background: rgba(79,140,255,.08);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 24px;
+  }
+  .verdict h2 { font-size: 17px; margin-bottom: 8px; color: var(--accent); }
+  .verdict p { font-size: 15px; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 18px;
+  }
+  h2 {
+    font-size: 19px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+    letter-spacing: -.01em;
+  }
+  h3 { font-size: 15px; margin: 16px 0 8px; color: var(--accent2); }
+  p { margin-bottom: 10px; font-size: 14.5px; }
+  ul, ol { margin: 8px 0 12px 20px; font-size: 14.5px; }
+  li { margin-bottom: 6px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    margin: 12px 0;
+  }
+  th, td {
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  td:last-child, th:last-child { text-align: right; }
+  tr:last-child td { border-bottom: none; }
+  .good { color: var(--good); font-weight: 600; }
+  .bad { color: var(--bad); font-weight: 600; }
+  .warn { color: var(--warn); font-weight: 600; }
+  .muted { color: var(--muted); }
+  .pill {
+    display: inline-block;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin: 2px 4px 2px 0;
+    border: 1px solid var(--border);
+    color: var(--muted);
+  }
+  .pill.yes { color: var(--good); border-color: rgba(61,220,151,.4); }
+  .pill.no { color: var(--bad); border-color: rgba(255,107,107,.4); }
+  .callout {
+    border-left: 3px solid var(--accent);
+    background: var(--card2);
+    padding: 14px 16px;
+    border-radius: 0 10px 10px 0;
+    margin: 14px 0;
+    font-size: 14px;
+  }
+  .timeline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 12px 0;
+  }
+  .timeline .step {
+    flex: 1 1 200px;
+    background: var(--card2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 13px;
+  }
+  .timeline .step b { display: block; margin-bottom: 4px; color: var(--accent); }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 20px;
+  }
+  .src { font-size: 11.5px; color: var(--muted); }
+  .src a { color: var(--accent); text-decoration: none; }
+  @media print {
+    body { background: #fff; color: #111; }
+    section, header, .verdict { background: #fff; border-color: #ccc; }
+    .verdict { background: #f0f6ff; }
+    h3, .step b { color: #146; }
+    th, .muted, .src { color: #555; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="tag">Resumen de decisión · Diciembre 2026</span>
+    <h1>GMKtec EVO-X5 Pro<br>¿Merece la pena para 4 amigos?</h1>
+    <p class="sub">Mini-PC de IA con AMD Ryzen AI Max+ Pro 495 y 192 GB de RAM unificada</p>
+  </header>
+
+  <div class="verdict">
+    <h2>Veredicto en una frase</h2>
+    <p><strong>Merece la pena solo si los 4 queréis montar un servidor de IA local compartido con uso intensivo.</strong> Para cualquier otro propósito —y para la mayoría de usos realistas del grupo— un modelo de 70–123 B en una máquina de <strong>128 GB (~3.500 €)</strong> os da el 90 % del valor por la mitad de precio. La versión de 192 GB (~6.600 €) es la peor compra ahora mismo: pagáis el pico de precio de la memoria justo cuando los modelos necesitan cada vez menos.</p>
+  </div>
+
+  <section>
+    <h2>1 · Qué es</h2>
+    <table>
+      <tr><th>Componente</th><th>Detalle</th></tr>
+      <tr><td>CPU</td><td>Zen 5, 16 núcleos / 32 hilos, hasta 5,2 GHz</td></tr>
+      <tr><td>iGPU</td><td>Radeon 8065S (RDNA 3.5, 40 CU) ≈ RTX 4060</td></tr>
+      <tr><td>NPU</td><td>XDNA 2, ~55 TOPS</td></tr>
+      <tr><td>RAM</td><td>192 GB LPDDR5X-8533 unificada (soldada, no ampliable)</td></tr>
+      <tr><td>Ancho de banda</td><td>~273 GB/s</td></tr>
+      <tr><td>Almacenamiento</td><td>2 TB / 4 TB PCIe 4.0 + slots M.2 extra</td></tr>
+      <tr><td>Conectividad</td><td>2× USB4 (40 Gbps), 2× LAN 10 GbE</td></tr>
+      <tr><td>Precio Europa</td><td>~6.599 € (2 TB) · ~6.800–6.900 € (4 TB)</td></tr>
+    </table>
+    <p class="muted">Su gracia es la RAM unificada: puede cargar modelos de IA de hasta ~320 mil millones de parámetros en local. Es el <strong>más barato por GB de memoria</strong> de su categoría (~34 €/GB), por debajo de DGX Spark y Apple.</p>
+  </section>
+
+  <section>
+    <h2>2 · Precios: ¿hacia dónde van?</h2>
+    <p>El precio no lo manda el chip, sino la <strong>memoria DRAM</strong>, que está en máximos de 15 años: los precios de contrato subieron ~58–63 % en un trimestre y la producción está vendida para todo 2027.</p>
+    <div class="timeline">
+      <div class="step"><b>Próximos 6–12 meses</b>Precio plano o al alza. No esperes rebajas reales.</div>
+      <div class="step"><b>Mediados de 2027</b>Posible techo si la DRAM deja de subir.</div>
+      <div class="step"><b>Q1 2027</b>Llegan plataformas nuevas; los modelos viejos (395) empiezan a bajar.</div>
+      <div class="step"><b>2–3 años</b>Mini-PCs Strix Halo baratos con stock sobrante.</div>
+    </div>
+    <div class="callout"><strong>Implicación:</strong> si podéis esperar ~1 año, apuntad a un <strong>395 de 128 GB</strong> (hoy ~3.500 €) que bajará más. Si lo queréis ya, el precio actual "es lo que hay": no va a pinchar en semanas.</div>
+  </section>
+
+  <section>
+    <h2>3 · La optimización de modelos: la pieza que cambia todo</h2>
+    <p>Los modelos necesitan cada vez menos memoria. Regla actual con cuantización Q4_K_M (4 bits): <strong>~0,6 GB por cada mil millones de parámetros</strong>.</p>
+    <table>
+      <tr><th>Modelo</th><th>Parámetros</th><th>RAM (Q4)</th><th>Dónde cabe</th></tr>
+      <tr><td>Qwen3.8-27B</td><td>27 B</td><td>~17–20 GB</td><td>32 GB</td></tr>
+      <tr><td>Qwen3.6-35B-A3B (MoE)</td><td>35 B / 3 B activos</td><td>~25 GB</td><td>64 GB</td></tr>
+      <tr><td>Modelo 70B</td><td>70 B</td><td>~45 GB</td><td>64 GB (justo)</td></tr>
+      <tr><td>Modelo ~123B (MoE)</td><td>123 B</td><td>~75 GB</td><td>96–128 GB</td></tr>
+      <tr><td>Modelo 300B+ (denso)</td><td>300 B</td><td>~180 GB</td><td><span class="bad">192 GB (único caso)</span></td></tr>
+    </table>
+
+    <h3>Dónde los modelos pequeños ya alcanzan</h3>
+    <ul>
+      <li><strong>Efecto meseta:</strong> los 30–70 B logran puntuaciones cercanas a los mejores en tareas prácticas.</li>
+      <li><strong>Un 14 B ya bate parcialmente a un 671 B</strong> (Nemotron-Cascade vs. DeepSeek-R1, 5 de 14 benchmarks).</li>
+      <li><strong>SWE-bench se satura:</strong> en código la talla ya casi no distingue (1,3 puntos entre los 5 mejores).</li>
+    </ul>
+
+    <h3>Dónde los grandes siguen ganando (y es estructural)</h3>
+    <ul>
+      <li><span class="bad">No se recuperan de un error:</span> los destilados entran en bucles de backtracking; el grande se autocorrige.</li>
+      <li><span class="bad">Colapsan en contexto largo:</span> los errores se acumulan en secuencias largas.</li>
+      <li><span class="bad">Impuesto de veracidad:</span> por debajo de una escala crítica no pueden ser a la vez capaces y honestos.</li>
+      <li><span class="bad">Razonamiento profundo:</span> GPQA aún separa 9,1 puntos; ahí la escala manda.</li>
+    </ul>
+
+    <div class="callout"><strong>Lectura clave:</strong> el modelo pequeño es excelente mientras no se equivoque y la tarea sea corta. El grande vale su RAM en tareas <strong>largas, difíciles y que requieren autocorrección</strong>. Y ese "muro" se estrecha cada trimestre (OPAL, CADENCE, destilación on-policy).</div>
+  </section>
+
+  <section>
+    <h2>4 · Matriz de decisión para 4 amigos</h2>
+    <table>
+      <tr><th>Uso</th><th>¿Necesita 300 B?</th></tr>
+      <tr><td>Chat privado, resúmenes, RAG sobre PDFs</td><td><span class="pill no">No — 70 B sobra</span></td></tr>
+      <tr><td>Ayuda de programación normal</td><td><span class="pill no">No — coder 30–70 B rinde igual</span></td></tr>
+      <tr><td>Generar imágenes / voz</td><td><span class="pill no">No — son modelos pequeños</span></td></tr>
+      <tr><td>Agente de codificación autónomo de horas (se autocorrige)</td><td><span class="pill yes">Sí — aquí marca diferencia</span></td></tr>
+      <tr><td>Razonamiento científico/técnico de vanguardia, tareas muy largas</td><td><span class="pill yes">Sí</span></td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>5 · Recomendación final</h2>
+    <table>
+      <tr><th>Opción</th><th>Precio aprox.</th><th>Para quién</th></tr>
+      <tr><td class="good">EVO-X2 · 128 GB</td><td>~3.500 €</td><td>El punto dulce para 4 amigos (≈ 875 €/persona)</td></tr>
+      <tr><td>Framework Desktop · 64 GB</td><td>más barato</td><td>2 personas o uso ligero</td></tr>
+      <tr><td class="warn">EVO-X5 Pro · 192 GB</td><td>~6.600 €</td><td>Solo si corréis 300 B+ o servicio multi-usuario intensivo</td></tr>
+      <tr><td>Nube (RunPod, Vast)</td><td>por horas</td><td>Si el uso no es 24/7, sale mucho más barato</td></tr>
+    </table>
+    <div class="callout"><strong>Conclusión:</strong> los modelos grandes sí se justifican, pero solo para la "cola difícil". Para 4 amigos con uso realista, un <strong>70–123 B en 128 GB</strong> captura casi todo el valor práctico, y lo que os ahorráis frente al EVO-X5 Pro compra años de nube si algún día necesitáis el gigante.</div>
+  </section>
+
+  <footer>
+    <p class="src">Fuentes: <a href="https://www.techradar.com/pro/gmktec-evo-x5-pro-mini-pc-review">TechRadar</a> ·
+      <a href="https://www.frandroid.com/marques/amd/3299167_test-gmktec-evo-x5-pro">Frandroid</a> ·
+      <a href="https://www.tomshardware.com/pc-components/dram/amds-gorgon-halo-pushes-on-device-ai-memory-to-192gb-as-dram-prices-hit-15-year-high">Tom's Hardware (DRAM)</a> ·
+      <a href="https://frame.work/lt/en/blog/choosing-a-framwork-desktop-for-local-ai">Framework (guía 32/64/128 GB)</a> ·
+      <a href="https://benchlm.ai/best/ollama-models">BenchLM</a> ·
+      <a href="https://browse-export.arxiv.org/abs/2612.44020">arXiv 2612.44020</a> ·
+      <a href="https://browse-export.arxiv.org/abs/2609.31947">OPAL</a></p>
+    <p style="margin-top:10px;">Generado el 29 de diciembre de 2026 · Abre en cualquier navegador o imprime a PDF para compartir.</p>
+  </footer>
+
+</div>
+</body>
+</html>
